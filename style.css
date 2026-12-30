@@ -87,3 +87,7 @@
   .career-table .career-client{font-size:11px;overflow-wrap:anywhere}
   .career-table .career-project strong{font-size:12px;overflow-wrap:anywhere}
 }
+
+/* Three-column view until exact client names are approved for public disclosure */
+.career-table th:first-child{width:24%}.career-table th:nth-child(2){width:auto}.career-table th:last-child{width:22%}
+@media(max-width:740px){.career-table th:first-child{width:28%}.career-table th:last-child{width:23%}}
