@@ -1,82 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UX/UI Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="복잡한 업무와 정책을 명확한 시스템으로 구조화하는 시니어 기획자의 포트폴리오.">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#F7F5F1">
+  <title>The Thinking Architect — 시니어 기획 포트폴리오</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
 </head>
 <body>
-  <header class="header">
-    <a class="logo" href="index.html">UX PORTFOLIO</a>
-    <nav class="nav">
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" aria-label="The Thinking Architect 홈"><span class="brand-mark">TA<span>.</span></span><span class="brand-name">THE THINKING<br>ARCHITECT</span></a>
+    <nav aria-label="주 메뉴">
+      <a href="#thinking">Thinking</a><a href="#work">Work</a><a href="#lab">Lab</a><a href="#about">About</a>
     </nav>
-  </header>
+  </div>
+</header>
+<main id="main">
+  <section id="home" class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="kicker"><span class="dot"></span> STRATEGY &nbsp; / &nbsp; SYSTEM &nbsp; / &nbsp; EXPERIENCE</p>
+      <h1 id="hero-title">Order within<br><em>complexity.</em></h1>
+      <h2>복잡함 속에서 질서를 설계합니다.</h2>
+      <p class="intro">화면을 설계하기 전에 업무, 정책, 데이터의 관계를 발견합니다. 복잡한 요구를 명확한 구조와 지속 가능한 경험으로 바꿉니다.</p>
+      <a class="action" href="#thinking">사고의 구조 탐색하기 <span aria-hidden="true">↘</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <canvas id="heroArt"></canvas>
+      <div class="art-top"><span>FORM / FIELD</span><span>01 — CLARITY</span></div>
+      <div class="art-bottom"><i></i><span>From scattered inputs<br>to coherent systems.</span></div>
+    </div>
+    <div class="hero-foot"><span>BUSINESS ANALYSIS</span><span>SYSTEM PLANNING</span><span>UX ARCHITECTURE</span></div>
+  </section>
 
-  <main>
-    <section class="hero">
-      <p class="eyebrow">UX / UI PLANNER</p>
-      <h1>복잡한 서비스를<br>명확한 경험으로 설계합니다.</h1>
-      <p class="lead">
-        금융·관리자 시스템을 중심으로 서비스 구조와 사용자 흐름을 설계합니다.
-      </p>
-    </section>
-
-    <section id="about" class="section split">
-      <div>
-        <p class="section-label">ABOUT</p>
-        <h2>구조를 정리하고<br>업무 흐름을 단순화합니다.</h2>
+  <section id="thinking" class="thinking band" aria-labelledby="thinking-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div><p class="kicker"><span class="dot"></span> THINKING</p><h2 id="thinking-title">화면보다 먼저<br>설계해야 하는 것들.</h2></div>
+        <p>하나의 업무를 네 가지 관점으로 바라봅니다. 무엇을 해결하고, 어떤 제약을 지키며, 어떻게 연결하고, 누가 경험하는지 함께 판단합니다.</p>
       </div>
-      <p class="description">
-        요구사항 분석부터 IA, 화면 설계, UX 개선까지 프로젝트 전반의 경험을 설계합니다.
-        복잡한 업무 시스템을 사용자가 빠르게 이해할 수 있는 구조로 바꾸는 데 집중합니다.
-      </p>
-    </section>
-
-    <section id="projects" class="section">
-      <p class="section-label">SELECTED PROJECTS</p>
-
-      <div class="project-list">
-        <a class="project-row" href="project01.html">
-          <span class="project-no">01</span>
-          <div>
-            <p class="project-type">FINANCIAL · ADMIN</p>
-            <h3>증권사 프로모션 관리자 시스템</h3>
-            <p>미션·리워드 운영 구조를 확장 가능한 UX로 설계</p>
+      <div class="map">
+        <div class="map-side">
+          <p class="map-label">INTERACTIVE THINKING MAP</p>
+          <h3>같은 문제,<br>다른 설계 관점.</h3>
+          <p>검토와 처리가 필요한 일반화된 운영 사례를 관점별로 탐색해 보세요.</p>
+          <div class="map-tabs" role="group" aria-label="설계 관점 선택">
+            <button type="button" data-view="business" aria-pressed="true">01 <strong>Business</strong><span>업무</span></button>
+            <button type="button" data-view="policy" aria-pressed="false">02 <strong>Policy</strong><span>정책</span></button>
+            <button type="button" data-view="system" aria-pressed="false">03 <strong>System</strong><span>시스템</span></button>
+            <button type="button" data-view="ux" aria-pressed="false">04 <strong>UX</strong><span>경험</span></button>
           </div>
-          <span class="project-arrow">↗</span>
-        </a>
-
-        <div class="project-row muted">
-          <span class="project-no">02</span>
-          <div>
-            <p class="project-type">ENTERPRISE</p>
-            <h3>영업지원 시스템</h3>
-            <p>복잡한 업무 프로세스와 정보를 사용자 중심으로 구조화</p>
-          </div>
-          <span class="project-arrow">—</span>
         </div>
-
-        <div class="project-row muted">
-          <span class="project-no">03</span>
-          <div>
-            <p class="project-type">ADMIN UX</p>
-            <h3>시스템 관리 UX</h3>
-            <p>권한, 변경이력, 운영 기능의 효율적인 관리 경험 설계</p>
-          </div>
-          <span class="project-arrow">—</span>
+        <div class="map-main" aria-live="polite" aria-atomic="true">
+          <div class="map-meta"><span id="mapIndex">01 / BUSINESS</span><span>GENERALIZED EXAMPLE</span></div>
+          <h3 id="mapTitle">업무 흐름의 구조화</h3>
+          <p id="mapQuestion" class="map-question">누가, 언제, 어떤 일을 처리해야 하는가?</p>
+          <ol class="flow" id="mapFlow"><li><span>01</span>대상 발생</li><li><span>02</span>대상 확인</li><li><span>03</span>업무 검토</li><li><span>04</span>결과 처리</li></ol>
+          <div class="map-insight"><span>DESIGN PRINCIPLE</span><p id="mapInsight">업무의 시작과 종료, 담당 주체, 인계 조건을 먼저 정의합니다.</p></div>
         </div>
       </div>
-    </section>
+      <div class="method"><div><span>Discover</span><p>맥락과 요구를 파악</p></div><div><span>Structure</span><p>관계와 기준을 정의</p></div><div><span>Decide</span><p>대안과 근거를 비교</p></div><div><span>Validate</span><p>예외와 정합성을 검증</p></div></div>
+    </div>
+  </section>
 
-    <section id="contact" class="contact">
-      <p class="section-label">CONTACT</p>
-      <h2>Designing clear systems<br>for complex work.</h2>
-      <p>UX/UI Planning · Service Design · Admin UX</p>
-    </section>
-  </main>
+  <section id="work" class="wrap section" aria-labelledby="work-title">
+    <div class="section-head"><div><p class="kicker"><span class="dot"></span> SELECTED WORK</p><h2 id="work-title">Thinking in practice.</h2></div><p>실무에서 마주한 문제를 일반화하여 재구성했습니다. 실제 화면과 내부 산출물이 아닌, 기획 판단과 설계 방향을 중심으로 보여드립니다.</p></div>
+    <article class="case-feature">
+      <div class="case-visual visual-one" aria-hidden="true"><canvas data-art="layers"></canvas><span>STRUCTURE / 01</span></div>
+      <div class="case-copy"><p class="case-tag">SYSTEM STRATEGY · CONSULTING</p><h3>복잡한 업무 체계를<br>하나의 구조로.</h3><p>기존 시스템의 공통 기능과 업무 고유의 요구를 분리하여 개선 범위와 연계 방향을 정의합니다.</p><a class="action" href="#case-structure" data-open-case>기획 판단 살펴보기 <span aria-hidden="true">↘</span></a></div>
+    </article>
+    <details class="case-detail" id="case-structure"><summary>사례 상세 — 업무와 시스템의 경계 정의 <span>+</span></summary><div class="detail-grid"><div><h4>Context / Challenge</h4><p>여러 업무가 하나의 시스템을 이용할 때 모든 기능을 공통화하면 고유한 정책을 잃을 수 있고, 모두 분리하면 중복이 늘어납니다.</p></div><div><h4>Thinking / Decision</h4><p>업무 단계, 데이터 소유권, 기존 기능의 적합도를 기준으로 공통 활용·개선·별도 구성·연계의 대안을 비교합니다.</p></div><div><h4>Solution / Insight</h4><p>공통 영역과 업무 특화 영역의 경계를 명시하고, 연계 기준과 미결 정책을 분리해 후속 설계의 범위를 명확하게 합니다. 이는 구축 성과가 아닌 컨설팅 산출 관점입니다.</p><a class="text-link" href="#decision-reuse">관련 판단 원칙 보기 ↗</a></div></div></details>
+    <div class="case-grid">
+      <article class="case-small"><div class="case-visual visual-two" aria-hidden="true"><canvas data-art="branch"></canvas><span>POLICY / 02</span></div><p class="case-tag">POLICY DESIGN</p><h3>변하는 정책에도<br>흔들리지 않는 구조.</h3><p>처리 전 검증과 예외 분기를 분리하고 업무 상태의 책임을 명확히 합니다.</p><details class="case-detail"><summary>기획 판단 살펴보기 <span>+</span></summary><div class="detail-stack"><h4>Challenge</h4><p>정상 처리 흐름만 정의하면 제한 조건이나 예외 발생 시 담당자가 무엇을 판단해야 하는지 모호해집니다.</p><h4>Decision</h4><p>자격 확인, 한도 검증, 이상 상태 검토를 구분하고 통과·보류·제외 상태 및 처리 근거를 정의합니다.</p><h4>Insight</h4><p>예외는 화면에 나중에 추가하는 기능이 아니라 처음부터 업무 정책과 상태 모델에 포함할 설계 대상입니다.</p></div></details></article>
+      <article class="case-small"><div class="case-visual visual-three" aria-hidden="true"><canvas data-art="grid"></canvas><span>EXPERIENCE / 03</span></div><p class="case-tag">UX ARCHITECTURE</p><h3>기능은 확장되더라도<br>경험은 단순하게.</h3><p>업무 맥락과 정보 우선순위를 유지하는 확장형 조회 및 관리 패턴을 설계합니다.</p><details class="case-detail"><summary>기획 판단 살펴보기 <span>+</span></summary><div class="detail-stack"><h4>Challenge</h4><p>한 대상에 여러 관련 정보가 붙을 때 고정 필드와 무리한 화면 분할은 확장을 어렵게 합니다.</p><h4>Decision</h4><p>대상 중심 요약을 유지하고 관련 이력은 성격에 따라 분리합니다. 필수 정보는 항상 확인할 수 있도록 하고 선택적 상세만 단계적으로 제공합니다.</p><h4>Insight</h4><p>확장성은 숨기는 정보의 양보다 데이터 관계와 사용자 과업에 맞는 구조로 확보해야 합니다.</p></div></details></article>
+    </div>
+  </section>
+
+  <section id="lab" class="lab band" aria-labelledby="lab-title">
+    <div class="wrap">
+      <div class="section-head"><div><p class="kicker"><span class="dot"></span> PLANNING LAB</p><h2 id="lab-title">Decisions, not just deliverables.</h2></div><p>기획에서 반복되는 질문을 독립적인 판단 기준으로 정리합니다. 대안과 선택 조건을 살펴보고 다른 업무에도 적용해 볼 수 있습니다.</p></div>
+      <div class="archive">
+        <div class="archive-head"><h3>Decision Archive</h3><div class="filters" role="group" aria-label="의사결정 주제 필터"><button aria-pressed="true" data-filter="all">전체</button><button aria-pressed="false" data-filter="system">시스템</button><button aria-pressed="false" data-filter="policy">정책</button><button aria-pressed="false" data-filter="ux">UX</button><button aria-pressed="false" data-filter="method">방법론</button></div></div>
+        <div id="archiveList">
+          <details class="decision" id="decision-reuse" data-category="system"><summary><span class="decision-no">D01</span><div><p>SYSTEM STRATEGY</p><h4>기존 시스템은 어디까지 활용해야 할까?</h4></div><span class="plus">+</span></summary><div class="decision-body"><p><b>대안</b> 공통 활용 / 개선 / 별도 구성 / 연계</p><p><b>판단 기준</b> 기능 적합도, 정책 차이, 데이터 독립성, 변경 영향, 운영 비용.</p><p><b>원칙</b> 공통 기능은 활용하되 업무 고유의 정책과 정보 구조를 억지로 맞추지 않습니다. 불확실한 항목은 검증 과제로 남깁니다.</p><a class="text-link" href="#case-structure" data-open-case>관련 사례 보기 ↗</a></div></details>
+          <details class="decision" data-category="policy"><summary><span class="decision-no">D02</span><div><p>POLICY DESIGN</p><h4>정상 흐름만 설계하면 충분할까?</h4></div><span class="plus">+</span></summary><div class="decision-body"><p><b>대안</b> 일괄 처리 / 단계별 검증 / 예외 발생 시 수동 검토.</p><p><b>판단 기준</b> 오류의 영향 범위, 검증 가능 시점, 책임 주체와 재처리 가능성.</p><p><b>원칙</b> 처리 이전에 가능한 검증을 정의하고, 예외 유형과 후속 조치를 연결합니다.</p></div></details>
+          <details class="decision" data-category="ux"><summary><span class="decision-no">D03</span><div><p>UX ARCHITECTURE</p><h4>한 화면에서 얼마나 많은 정보를 보여줘야 할까?</h4></div><span class="plus">+</span></summary><div class="decision-body"><p><b>대안</b> 전체 펼침 / 탭 분리 / 상세 확장.</p><p><b>판단 기준</b> 필수 정보, 비교 필요성, 정보 유형별 밀도, 반복 탐색 횟수.</p><p><b>원칙</b> 판단에 필요한 정보는 항상 노출하고, 동일한 업무 맥락에서 관련 정보를 탐색할 수 있도록 설계합니다.</p></div></details>
+          <details class="decision" data-category="method"><summary><span class="decision-no">D04</span><div><p>AI &amp; PLANNING</p><h4>AI는 기획자의 사고를 어떻게 확장할 수 있을까?</h4></div><span class="plus">+</span></summary><div class="decision-body"><p><b>대안</b> 단일 AI 초안 / 관점별 독립 검토 / 사람이 최종 판단하는 교차검증.</p><p><b>판단 기준</b> 근거 추적 가능성, 누락·모순 검출, 보안 및 검증 비용.</p><p><b>원칙</b> 민감정보를 제외하고 질문과 검증 기준을 분리합니다. 서로 다른 결과는 근거로 검증하되 최종 책임은 기획자가 갖습니다.</p></div></details>
+        </div>
+      </div>
+      <div class="experiment">
+        <div><p class="kicker">DECISION STUDIO</p><h3>공통 활용과 별도 설계,<br>어느 쪽이 적합할까요?</h3><p>가상의 조건을 선택해 판단 기준이 어떻게 달라지는지 확인해 보세요. 실제 시스템 결정이 아닌 교육용 비교 도구입니다.</p></div>
+        <div class="simulator">
+          <fieldset><legend>기존 기능의 업무 적합도</legend><label><input type="radio" name="fit" value="high" checked> 높음</label><label><input type="radio" name="fit" value="low"> 낮음</label></fieldset>
+          <fieldset><legend>업무 고유 정책·데이터의 독립성</legend><label><input type="radio" name="unique" value="low" checked> 낮음</label><label><input type="radio" name="unique" value="high"> 높음</label></fieldset>
+          <div class="sim-result" aria-live="polite"><span>우선 검토 방향</span><h4 id="simTitle">공통 기능 활용</h4><p id="simText">기존 기능 적합도가 높고 독립성이 낮다면 공통화를 우선 검토합니다. 변경 영향과 권한 기준은 별도로 확인합니다.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="wrap section about" aria-labelledby="about-title">
+    <div><p class="kicker"><span class="dot"></span> ABOUT</p><h2 id="about-title">Think deeper.<br><em>Design clearer.</em></h2><p class="about-lead">시니어 UX/UI 기획 · IT 컨설팅</p><p>요구사항을 분석하고 업무와 정책을 구조화하며, 시스템의 연결 관계와 사용자 경험을 설계합니다. 기획의 역할은 화면을 만드는 데서 끝나지 않는다고 생각합니다.</p></div>
+    <div class="expertise"><dl><div><dt>Business Analysis</dt><dd>현황 분석 · 업무 분류 · 개선 과제 정의</dd></div><div><dt>System Planning</dt><dd>정보 구조 · 시스템 역할 · 연계 방향</dd></div><div><dt>Policy Design</dt><dd>업무 규칙 · 상태 모델 · 예외 처리</dd></div><div><dt>UX Architecture</dt><dd>화면 흐름 · 공통 UI · 정보 우선순위</dd></div></dl></div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">TA<span>.</span></span><span class="brand-name">THE THINKING<br>ARCHITECT</span></a><p>실무 경험을 바탕으로 재구성한 사례와 기획 원칙입니다.</p><a href="#home" class="text-link">맨 위로 ↑</a></div></footer>
 </body>
 </html>
