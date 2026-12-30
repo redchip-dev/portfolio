@@ -62,3 +62,28 @@
 .journey-track p{font-size:13px!important;margin-top:6px;line-height:1.6;color:var(--muted)}
 @media(max-width:960px) and (min-width:741px){.journey-track{grid-template-columns:1fr 1fr;gap:26px 0}.journey-track li{padding-right:20px}}
 @media(max-width:740px){.journey-heading{grid-template-columns:1fr;gap:12px;margin-bottom:28px}.journey-track{grid-template-columns:1fr;gap:0;margin-left:5px}.journey-track li{padding:0 0 25px 22px;border-top:0;border-left:2px solid var(--journey-color)}.journey-track li::before{top:3px;left:-6px}.journey-track h4{margin:7px 0 8px}.journey-track li:last-child{padding-bottom:6px}}
+
+/* About — profile facts and source-aligned project history */
+.about{display:block}
+.about-profile{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,7vw,100px);align-items:center}
+.about-profile h2{font-size:clamp(46px,5.8vw,80px)}
+.profile-facts dl{margin:0;border-top:1px solid var(--line)}
+.profile-facts dl>div{display:grid;grid-template-columns:100px 1fr;gap:20px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line)}
+.profile-facts dt{font-size:13px;font-weight:650;color:var(--muted)}
+.profile-facts dd{margin:0;font-weight:600;font-size:16px}
+.profile-facts dd.profile-years{font-size:clamp(25px,3vw,36px);letter-spacing:-.04em;color:var(--accent-ink)}
+.profile-facts small{display:block;font-size:11px;letter-spacing:0;color:var(--muted);font-weight:400}
+.career-journey{margin-top:clamp(45px,6vw,80px)}
+.career{margin-top:clamp(45px,6vw,80px)}
+.career-table th:first-child{width:22%}.career-table th:nth-child(2){width:17%}.career-table th:last-child{width:20%}
+.career-table td{padding-block:15px}
+.career-table .career-client{font-size:13px;color:var(--muted);font-weight:600;word-break:keep-all}
+.career-table .career-project strong{font-size:14px;font-weight:600}
+@media(max-width:740px){
+  .about-profile{grid-template-columns:1fr;gap:24px}
+  .profile-facts dl>div{grid-template-columns:86px 1fr;gap:10px}
+  .career-table th:first-child{width:23%}.career-table th:nth-child(2){width:19%}.career-table th:last-child{width:21%}
+  .career-table th,.career-table td{padding:11px 6px}
+  .career-table .career-client{font-size:11px;overflow-wrap:anywhere}
+  .career-table .career-project strong{font-size:12px;overflow-wrap:anywhere}
+}
